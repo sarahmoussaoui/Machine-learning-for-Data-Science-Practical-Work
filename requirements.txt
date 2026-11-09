@@ -5,3 +5,5 @@ scipy
 scikit-learn
 pyclustering
 mlxtend
+seaborn
+graphviz
