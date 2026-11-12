@@ -7,3 +7,8 @@ pyclustering
 mlxtend
 seaborn
 graphviz
+# deep learning libraires
+tensorflow
+spacy
+vaderSentiment
+opencv-python
